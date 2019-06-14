@@ -9,7 +9,7 @@
 | `album_id`        | integer   | not null, indexed         |
 | `source`          | string    | not null                  |
 | `track_num`       | integer   | not null                  |         
-| `date_added`      | date      | not null                  |
+| `date_added`      | date      |                           |
 | `duration`        | integer   | not null                  |
 | `plays`           | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
