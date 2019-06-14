@@ -33,6 +33,7 @@
 + artist_id references artists
 + index on `name`
 + index on `artist_id`
++ index on [:name, :artist_id], unique: true
 
 ## `artists`
 | column name       | data type | details                   |
@@ -58,6 +59,7 @@
 + owner_id references users
 + index on `name`
 + index on `owner_id`
++ index on [:owner_id, :name], unique: true
 
 ## `songlist`
 | column name       | data type | details                   |
@@ -99,8 +101,7 @@
 
 + user_id references users
 + playlist_id references playlists
-+ index on `user_id`
-+ index on `playlist_id`
++ index on [:user_id, :playlist_id], unique: true
 
 ## `friends`
 | column name       | data type | details                   |
@@ -113,5 +114,4 @@
 
 + owner_id references users
 + friend_id references users
-+ index on `owner_id`
-+ index on `friend_id`
++ index on [:owner_id, :friend_id], unique: true
