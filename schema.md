@@ -9,7 +9,6 @@
 | `album_id`        | integer   | not null, indexed         |
 | `source`          | string    | not null                  |
 | `track_num`       | integer   | not null                  |         
-| `date_added`      | date      |                           |
 | `duration`        | integer   | not null                  |
 | `plays`           | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
@@ -40,7 +39,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null, indexed         |
-| `mon_listeners`   | integer   | not null.                 |
+| `mon_listeners`   | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
