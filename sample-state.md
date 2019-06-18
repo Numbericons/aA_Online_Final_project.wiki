@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     songs: {
@@ -130,3 +131,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
